@@ -6,6 +6,7 @@ import (
 	"os"
 	"strings"
 
+	"github.com/enchkato/assignment1/bank"
 	"github.com/enchkato/assignment1/company"
 	"github.com/enchkato/assignment1/library"
 	"github.com/enchkato/assignment1/shapes"
@@ -27,6 +28,8 @@ func main() {
 			shapes.Run()
 		case "3":
 			company.Run()
+		case "4":
+			bank.RunMenu(sc)
 		case "0":
 			fmt.Println("Bye.")
 			return
